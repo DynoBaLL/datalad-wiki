@@ -81,6 +81,13 @@ datalad
 :::
 ::::
 
+#### Tenant Creation
+
+The tenant is created by the project manager, who is responsible for setting up the tenant's administration console and managing the users and permissions.
+
+Namespaces -> Create Namespace -> Name: `[S3_BUCKET]` ->
+
+Namespaces -> Protocols -> Enable Hitachi API for Amazon S3
 (user-creation)=
 #### User creation
 
